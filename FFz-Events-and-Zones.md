@@ -1080,10 +1080,9 @@
 	- ZoneName: Zul'Drak
 
 
-## Instances:
-### 5-Man:
+# Instances:
 
-### Vanilla WoW:
+## Vanilla WoW:
 
 - Ragefire Chasm
 - Wailing Caverns
@@ -1106,7 +1105,7 @@
 - Stratholme
 - Scholomance
 
-### Burning Crusade:
+## Burning Crusade:
 
 - Hellfire Ramparts
 - The Blood Furnace
@@ -1125,7 +1124,7 @@
 - The Black Morass
 - Magisters' Terrace
 
-### Wrath of the Lich King:
+## Wrath of the Lich King:
 
 - Utgarde Keep
 - The Nexus
@@ -1146,6 +1145,7 @@
 
 
 ## Battleground:
+
 - Alterac Valley
 - Arathi Basin
 - Eye of the Storm
