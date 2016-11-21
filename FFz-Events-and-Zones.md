@@ -54,7 +54,7 @@
 
 ### Horde: (Horde or Hostile)
 
-**- Sunstrider Isle, Eversong Woods ( Blood Elf Starting Area ) **
+- **Sunstrider Isle, Eversong Woods** ( Blood Elf Starting Area )
 	- ZoneName: Eversong Woods
 	- SubZoneName:
 		- Sunstrider Isle
@@ -62,19 +62,19 @@
 		- Shrine of Dath'Remar
 	- MiniMapZoneName:
 		- The Sunspire- The Sunspire
-**- Deathknell, Tirisfal Glades ( Undead Starting Area )**
+- **Deathknell, Tirisfal Glades** ( Undead Starting Area )
 	- ZoneName: Tirisfal Glades
 	- SubZoneName:
 		- Deathknell
 		- Shadow Grave
 		- Night Web's Hollow
-**- Valley of Trials, Durotar ( Orc and Troll Starting Area )**
+- **Valley of Trials, Durotar** ( Orc and Troll Starting Area )
 	- ZoneName: Durotar
 	- SubZoneName:
 		- Valley of Trials
 		- The Den
 		- Burning Blade Coven
-**- Camp Narache, Mulgore ( Tauren Starting Area )**
+- **Camp Narache, Mulgore** ( Tauren Starting Area )
 	- ZoneName: Mulgore
 	- SubZoneName:
 		- Camp Narache
@@ -82,20 +82,20 @@
 			
 ### Alliance: (Alliance or Hostile)
 
-**- Coldridge Valley, Dun Morogh ( Dwarf and Gnome Starting Area )**
+- **Coldridge Valley, Dun Morogh** ( Dwarf and Gnome Starting Area )
 	- ZoneName: Dun Morogh
 	- SubZoneName:
 		- Coldridge Valley
 	- MiniMapZoneName:
 		- Anvilmar
-**- Northshire Valley, Elwynn Forest ( Human Starting Area )**
+- **Northshire Valley, Elwynn Forest** ( Human Starting Area )
 	- ZoneName: Elwynn Forest
 	- SubZoneName:
 		- Northshire Valley
 		- Northshire Abbey
 		- Echo Ridge Mine
 		- Northshire Vineyards
-**- Ammen Vale, Azuremyst Isle ( Draenei Starting Area )**
+- **Ammen Vale, Azuremyst Isle** ( Draenei Starting Area )
 	- ZoneName: Azuremyst Isle
 	- SubZoneName:
 		- Ammen Vale
@@ -105,7 +105,7 @@
 		- Nestlewood Hills
 		- Nestlewood Thicket
 		- Shadow Ridge
-**- Shadowglen, Teldrassil ( Night Elf Starting Area )**
+- **Shadowglen, Teldrassil** ( Night Elf Starting Area )
 	- ZoneName: Teldrassil
 	- SubZoneName:
 		- Shadowglen
