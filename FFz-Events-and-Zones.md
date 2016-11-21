@@ -1085,70 +1085,70 @@
 
 ### Vanilla WoW:
 
-	- Ragefire Chasm
-	- Wailing Caverns
-	- The Deadmines
-	- Shadowfang Keep
-	- Blackfathom Deeps
-	- The Stockade
-	- Gnomeregan
-	- Razorfen Kraul
-	- Scarlet Monastery
-	- Razorfen Downs
-	- Uldaman
-	- Zul'Farrak
-	- Maraudon
-	- The Temple of Atal'Hakkar
-	- Blackrock Depths
-	- Lower Blackrock Spire
-	- Upper Blackrock Spire
-	- Dire Maul
-	- Stratholme
-	- Scholomance
+- Ragefire Chasm
+- Wailing Caverns
+- The Deadmines
+- Shadowfang Keep
+- Blackfathom Deeps
+- The Stockade
+- Gnomeregan
+- Razorfen Kraul
+- Scarlet Monastery
+- Razorfen Downs
+- Uldaman
+- Zul'Farrak
+- Maraudon
+- The Temple of Atal'Hakkar
+- Blackrock Depths
+- Lower Blackrock Spire
+- Upper Blackrock Spire
+- Dire Maul
+- Stratholme
+- Scholomance
 
 ### Burning Crusade:
 
-	- Hellfire Ramparts
-	- The Blood Furnace
-	- The Slave Pens
-	- The Underbog
-	- Mana-Tombs
-	- Auchenai Crypts
-	- Sethekk Halls
-	- The Steamvault
-	- The Shattered Halls
-	- Shadow Labyrinth
-	- Old Hillsbrad Foothills
-	- The Mechanar
-	- The Botanica
-	- The Arcatraz
-	- The Black Morass
-	- Magisters' Terrace
+- Hellfire Ramparts
+- The Blood Furnace
+- The Slave Pens
+- The Underbog
+- Mana-Tombs
+- Auchenai Crypts
+- Sethekk Halls
+- The Steamvault
+- The Shattered Halls
+- Shadow Labyrinth
+- Old Hillsbrad Foothills
+- The Mechanar
+- The Botanica
+- The Arcatraz
+- The Black Morass
+- Magisters' Terrace
 
 ### Wrath of the Lich King:
 
-	- Utgarde Keep
-	- The Nexus
-	- Azjol-Nerub
-	- Ahn'kahet: The Old Kingdom
-	- Drak'Tharon Keep
-	- The Violet Hold
-	- Gundrak
-	- Halls of Stone
-	- Ulduar: Halls of Stone
-	- Halls of Lightning
-	- Utgarde Pinnacle
-	- The Culling of Stratholme
-	- Trial of the Champion
-	- The Forge of Souls
-	- Pit of Saron
-	- Halls of Reflection
+- Utgarde Keep
+- The Nexus
+- Azjol-Nerub
+- Ahn'kahet: The Old Kingdom
+- Drak'Tharon Keep
+- The Violet Hold
+- Gundrak
+- Halls of Stone
+- Ulduar: Halls of Stone
+- Halls of Lightning
+- Utgarde Pinnacle
+- The Culling of Stratholme
+- Trial of the Champion
+- The Forge of Souls
+- Pit of Saron
+- Halls of Reflection
 
 
 ## Battleground:
-	- Alterac Valley
-	- Arathi Basin
-	- Eye of the Storm
-	- Strand of the Ancients
-	- Warsong Gulch
-	- Isle of Conquest
+- Alterac Valley
+- Arathi Basin
+- Eye of the Storm
+- Strand of the Ancients
+- Warsong Gulch
+- Isle of Conquest
