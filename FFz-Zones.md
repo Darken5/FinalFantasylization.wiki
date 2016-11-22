@@ -280,7 +280,7 @@
 	- ZoneName: Ashenvale
 	- SubZoneName: Zoram'gar Outpost
 
-### Alliance: (Alliance or Hostile) (57)
+### Alliance: (Alliance or Hostile) (60)
 
 1. **Aerie Peak, The Hinterlands**
 	- ZoneName: The Hinterlands
@@ -306,6 +306,9 @@
 1. **Blood Watch, Bloodmyst Isle**
 	- ZoneName: Bloodmyst Isle
 	- SubZoneName: Blood Watch
+1. **Brackwell Pumpkin Patch, Elwynn Forest**
+	- ZoneName: Brackwell Pumpkin Patch
+	- SubZoneName: Blood Watch 
 1. **Brewnall Village, Dun Morogh**
 	- ZoneName: Dun Morogh
 	- SubZoneName: Brewnall Village
@@ -399,6 +402,12 @@
 1. **Stars' Rest, Dragonblight**
 	- ZoneName: Dragonblight
 	- SubZoneName: Stars' Rest (or) Star's Rest
+1. **Steelgrill's Depot, Dun Morogh**
+	- ZoneName: Dun Morogh
+	- SubZoneName: Steelgrill's Depot
+1. **Stonefield Farm, Elwynn Forest**
+	- ZoneName: Elwynn Forest
+	- SubZoneName: Stonefield Farm
 1. **Stonetalon Peak, Stonetalon Mountains**
 	- ZoneName: Stonetalon Mountains
 	- SubZoneName: Stonetalon Peak
