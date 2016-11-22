@@ -8,8 +8,7 @@
 		- Sunstrider Isle
 		- Falthrien Academy
 		- Shrine of Dath'Remar
-	- MiniMapZoneName:
-		- The Sunspire- The Sunspire
+	- MiniMapZoneName: The Sunspire
 - **Deathknell, Tirisfal Glades** ( Undead Starting Area )
 	- ZoneName: Tirisfal Glades
 	- SubZoneName:
@@ -32,10 +31,8 @@
 
 - **Coldridge Valley, Dun Morogh** ( Dwarf and Gnome Starting Area )
 	- ZoneName: Dun Morogh
-	- SubZoneName:
-		- Coldridge Valley
-	- MiniMapZoneName:
-		- Anvilmar
+	- SubZoneName: Coldridge Valley
+	- MiniMapZoneName: Anvilmar
 - **Northshire Valley, Elwynn Forest** ( Human Starting Area )
 	- ZoneName: Elwynn Forest
 	- SubZoneName:
@@ -77,100 +74,73 @@
 
 - **Orgrimmar**
 	- ZoneName: Orgrimmar
-	- SubZoneName:
-		- 
 - **Silvermoon City**
 	-ZoneName: Silvermoon City
-	- SubZoneName:
-		- The Shepherd's Gate
+	- SubZoneName: The Shepherd's Gate
 - **Thunder Bluff**
 	- ZoneName: Thunder Bluff
-	- SubZoneName:
-		- 
 - **Undercity**
 	- ZoneName: Undercity
-	- SubZoneName:
-			 - Ruins of Lordaeron
+	- SubZoneName: Ruins of Lordaeron
 			 
 ### Alliance: (Alliance or Hostile)
 
 - **Darnassus**
 	- ZoneName: Darnassus
 	- SubZoneName:
-		- 
 - **Ironforge**
 	- ZoneName: Ironforge
-	- SubZoneName:
-		- Gates of Ironforge
+	- SubZoneName: Gates of Ironforge
 - **Stormwind City**
 	- ZoneName: Stormwind City
-	- SubZoneName:
-		- 
 - **The Exodar**
 	- ZoneName: The Exodar
-	- SubZoneName:
-		- 
 			
 ### Neutral:
 
 - **Area 52, Netherstorm**
 	- ZoneName: Netherstorm
-	- SubZoneName:
-		- Area 52
+	- SubZoneName: Area 52
 - **Booty Bay, Stranglethorn Vale**
 	- ZoneName: Stranglethorn Vale
-	- SubZoneName:
-		- Booty Bay
+	- SubZoneName: Booty Bay
 - **Dalaran**
 	- ZoneName: Dalaran
 	- SubZoneName:
-		- 
 - **Acherus: The Ebon Hold, Eastern Plaguelands**
 	- ZoneName: Eastern Plaguelands
-	- SubZoneName:
-		- Acherus: The Ebon Hold
+	- SubZoneName: Acherus: The Ebon Hold
 - **Everlook, Winterspring**
 	- ZoneName: Winterspring
-	- SubZoneName:
-		- Everlook
+	- SubZoneName: Everlook
 - **Gadgetzan, Tanaris**
 	- ZoneName: Tanaris
-	- SubZoneName:
-		- Gadgetzan
+	- SubZoneName: Gadgetzan
 - **Ratchet, The Barrens**
 	- ZoneName: The Barrens
-	- SubZoneName:
-		- Ratchet
+	- SubZoneName: Ratchet
 - **Shattrath City**
 	- ZoneName: Shattrath City
-	- SubZoneName:
-		- Lower City
+	- SubZoneName: Lower City
 			
-
 ## Towns (w/subzones):
-
 ### Horde: (Horde or Hostile)
 
 - **Agmar's Hammer, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Agmar's Hammer
+	- SubZoneName: Agmar's Hammer
 - **Apothecary Camp, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Apothecary Camp
+	- SubZoneName: Apothecary Camp
 - **Bloodhoof Village, Mulgore**
 	- ZoneName: Mulgore
-	- SubZoneName:
-		- Bloodhoof Village
+	- SubZoneName: Bloodhoof Village
 - **Bloodvenom Post, Felwood**
 	- ZoneName: Felwood
-	- SubZoneName:
-		- Bloodvenom Post
+	- SubZoneName: Bloodvenom Post
 - **Brackenwall Village, Dustwallow Marsh**
 	- ZoneName: Dustwallow Marsh
-	- SubZoneName:
-		- Brackenwall Village
+	- SubZoneName: Brackenwall Village
 - **Brill, Tirisfal Glades**
 	- ZoneName: Tirisfal Glades
 	- SubZoneName:
@@ -178,387 +148,292 @@
 		- Brill Town Hall
 - **Bor'gorok Outpost, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Bor'gorok Outpost (or) Bor'gorok Outpost
+	- SubZoneName: Bor'gorok Outpost (or) Bor'gorok Outpost
 - **Camp Mojache, Feralas**
 	- ZoneName: Feralas
-	- SubZoneName:
-		- Camp Mojache
+	- SubZoneName: Camp Mojache
 - **Camp Oneqwah, Grizzly Hills**
 	- ZoneName: Grizzly Hills
-	- SubZoneName:
-		- Camp Oneqwah (or) Camp One'Qwah
+	- SubZoneName: Camp Oneqwah (or) Camp One'Qwah
 - **Camp Taurajo, The Barrens**
 	- ZoneName: The Barrens
-	- SubZoneName:
-		- Camp Taurajo
+	- SubZoneName: Camp Taurajo
 - **Camp Tunka'lo, The Storm Peaks**
 	- ZoneName: The Storm Peaks
-	- SubZoneName:
-		- Camp Tunka'lo
+	- SubZoneName: Camp Tunka'lo
 - **Camp Winterhoof, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Camp Winterhoof
+	- SubZoneName: Camp Winterhoof
 - **Conquest Hold, Grizzly Hills**
 	- ZoneName: Grizzly Hills
-	- SubZoneName:
-		- Conquest Hold
+	- SubZoneName: Conquest Hold
 - **The Crossroads, The Barrens**
 	- ZoneName: The Barrens
-	- SubZoneName:
-		- The Crossroads
+	- SubZoneName: The Crossroads
 - **Fairbreeze Village, Eversong Woods**
 	- ZoneName: Eversong Woods
-	- SubZoneName:
-		- Fairbreeze Village
+	- SubZoneName: Fairbreeze Village
 - **Falcon Watch, Hellfire Peninsula**
 	- ZoneName: Hellfire Peninsula
-	- SubZoneName:
-		- Falcon Watch
+	- SubZoneName: Falcon Watch
 - **Falconwing Square, Eversong Woods**
 	- ZoneName: Eversong Woods
-	- SubZoneName:
-		- Falconwing Square
+	- SubZoneName: Falconwing Square
 - **Flame Crest, Burning Steppes**
 	- ZoneName: Burning Steppes
-	- SubZoneName:
-		- Flame Crest
+	- SubZoneName: Flame Crest
 - **Freewind Post, Thousand Needles**
 	- ZoneName: Thousand Needles
-	- SubZoneName:
-		- Freewind Post
+	- SubZoneName: Freewind Post
 - **Garadar, Nagrand**
 	- ZoneName: Nagrand
-	- SubZoneName:
-		- Garadar
+	- SubZoneName: Garadar
 - **Ghost Walker Post, Desolace**
 	- ZoneName: Desolace
-	- SubZoneName:
-		- Ghost Walker Post
+	- SubZoneName: Ghost Walker Post
 - **Grom'arsh Crash-Site, The Storm Peaks**
 	- ZoneName: The Storm Peaks
-	- SubZoneName:
-		- Grom'arsh Crash-Site
+	- SubZoneName: Grom'arsh Crash-Site
 - **Grom'gol Base Camp, Stranglethorn Vale**
 	- ZoneName: Stranglethorn Vale
-	- SubZoneName:
-		- Grom'gol Base Camp (or) Grom'Gol Base Camp
+	- SubZoneName: Grom'gol Base Camp (or) Grom'Gol Base Camp
 - **Hammerfall, Arathi Highlands**
 	- ZoneName: Arathi Highlands
-	- SubZoneName:
-		- Hammerfall
+	- SubZoneName: Hammerfall
 - **Kargath, Badlands**
 	- ZoneName: Badlands
-	- SubZoneName:
-		- Kargath
+	- SubZoneName: Kargath
 - **Kor'kron Vanguard, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Kor'kron Vanguard (or) Kor'Kron Vanguard
+	- SubZoneName: Kor'kron Vanguard (or) Kor'Kron Vanguard
 - **Mok'Nathal Village, Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
-	- SubZoneName:
-		- Mok'Nathal Village
+	- SubZoneName: Mok'Nathal Village
 - **New Agamand, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- New Agamand
+	- SubZoneName: New Agamand
 - **Razor Hill, Durotar**
 	- ZoneName: Durotar
-	- SubZoneName:
-		- Razor Hill
+	- SubZoneName: Razor Hill
 - **Revantusk Village, The Hinterlands**
 	- ZoneName: The Hinterlands
-	- SubZoneName:
-		- Revantusk Village
+	- SubZoneName: Revantusk Village
 - **Sen'jin Village, Durotar**
 	- ZoneName: Durotar
-	- SubZoneName:
-		- Sen'jin Village
+	- SubZoneName: Sen'jin Village
 - **The Sepulcher, Silverpine Forest**
 	- ZoneName: Silverpine Forest
-	- SubZoneName:
-		- The Sepulcher
+	- SubZoneName: The Sepulcher
 - **Shadowmoon Village, Shadowmoon Valley**
 	- ZoneName: Shadowmoon Valley
-	- SubZoneName:
-		- Shadowmoon Village
+	- SubZoneName: Shadowmoon Village
 - **Shadowprey Village, Desolace**
 	- ZoneName: Desolace
-	- SubZoneName:
-		- Shadowprey Village
+	- SubZoneName: Shadowprey Village
 - **Splintertree Post, Ashenvale**
 	- ZoneName: Ashenvale
-	- SubZoneName:
-		- Splintertree Post
+	- SubZoneName: Splintertree Post
 - **Stonard, Swamp of Sorrows**
 	- ZoneName: Swamp of Sorrows
-	- SubZoneName:
-		- Stonard
+	- SubZoneName: Stonard
 - **Stonebreaker Hold, Terokkar Forest**
 	- ZoneName: Terokkar Forest
-	- SubZoneName:
-		- Stonebreaker Hold
+	- SubZoneName: Stonebreaker Hold
 - **Sunreaver's Command, Crystalsong Forest**
 	- ZoneName: Crystalsong Forest
-	- SubZoneName:
-		- Sunreaver's Command
+	- SubZoneName: Sunreaver's Command
 - **Sun Rock Retreat, Stonetalon Mountains**
 	- ZoneName: Stonetalon Mountains
-	- SubZoneName:
-		- Sun Rock Retreat
+	- SubZoneName: Sun Rock Retreat
 - **Swamprat Post, Zangarmarsh**
 	- ZoneName: Zangarmarsh
-	- SubZoneName:
-		- Swamprat Post
+	- SubZoneName: Swamprat Post
 - **Tarren Mill, Hillsbrad Foothills**
 	- ZoneName: Hillsbrad Foothills
-	- SubZoneName:
-		- Tarren Mill
+	- SubZoneName: Tarren Mill
 - **Taunka'le Village, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Taunka'le Village
+	- SubZoneName: Taunka'le Village
 - **Thrallmar, Hellfire Peninsula**
 	- ZoneName: Hellfire Peninsula
-	- SubZoneName:
-		- Thrallmar
+	- SubZoneName: Thrallmar
 - **Thunderlord Stronghold, Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
-	- SubZoneName:
-		- Thunderlord Stronghold
+	- SubZoneName: Thunderlord Stronghold
 - **Tranquillien, Ghostlands**
 	- ZoneName: Ghostlands
-	- SubZoneName:
-		- Tranquillien
+	- SubZoneName: Tranquillien
 - **Valormok, Azshara**
 	- ZoneName: Azshara
-	- SubZoneName:
-		- Valormok
+	- SubZoneName: Valormok
 - **Vengeance Landing, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Vengeance Landing
+	- SubZoneName: Vengeance Landing
 - **Venomspite, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Venomspite
+	- SubZoneName: Venomspite
 - **Warsong Hold, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Warsong Hold
+	- SubZoneName: Warsong Hold
 - **Zabra'jin, Zangarmarsh**
 	- ZoneName: Zangarmarsh
-	- SubZoneName:
-		- Zabra'jin
+	- SubZoneName: Zabra'jin
 - **Zoram'gar Outpost, Ashenvale**
 	- ZoneName: Ashenvale
-	- SubZoneName:
-		- Zoram'gar Outpost
+	- SubZoneName: Zoram'gar Outpost
 
 ### Alliance: (Alliance or Hostile)
 
 - **Aerie Peak, The Hinterlands**
 	- ZoneName: The Hinterlands
-	- SubZoneName:
-		- Aerie Peak
+	- SubZoneName: Aerie Peak
 - **Allerian Stronghold, Terokkar Forest**
 	- ZoneName: Terokkar Forest
-	- SubZoneName:
-		- Allerian Stronghold
+	- SubZoneName: Allerian Stronghold
 - **Amberpine Lodge, Grizzly Hills**
 	- ZoneName: Grizzly Hills
-	- SubZoneName:
-		- Amberpine Lodge
+	- SubZoneName: Amberpine Lodge
 - **Astranaar, Ashenvale**
 	- ZoneName: Ashenvale
-	- SubZoneName:
-		- Astranaar
+	- SubZoneName: Astranaar
 - **Auberdine, Darkshore**
 	- ZoneName: Darkshore
-	- SubZoneName:
-		- Auberdine
+	- SubZoneName: Auberdine
 - **Azure Watch, Azuremyst Isle**
 	- ZoneName: Azuremyst Isle
-	- SubZoneName:
-		- Azure Watch
+	- SubZoneName: Azure Watch
 - **Bael Modan, The Barrens**
 	- ZoneName: The Barrens
-	- SubZoneName:
-		- Bael Modan
+	- SubZoneName: Bael Modan
 - **Blood Watch, Bloodmyst Isle**
 	- ZoneName: Bloodmyst Isle
-	- SubZoneName:
-		- Blood Watch
+	- SubZoneName: Blood Watch
 - **Brewnall Village, Dun Morogh**
 	- ZoneName: Dun Morogh
-	- SubZoneName:
-		- Brewnall Village
+	- SubZoneName: Brewnall Village
 - **Chillwind Camp, Western Plaguelands**
 	- ZoneName: Western Plaguelands
-	- SubZoneName:
-		- Chillwind Camp
+	- SubZoneName: Chillwind Camp
 - **Darkshire, Duskwood**
 	- ZoneName: Duskwood
-	- SubZoneName:
-		- Darkshire
+	- SubZoneName: Darkshire
 - **Dolanaar, Teldrassil**
 	- ZoneName: Teldrassil
-	- SubZoneName:
-		- Dolanaar
+	- SubZoneName: Dolanaar
 - **Eastvale Logging Camp, Elwynn Forest**
 	- ZoneName: Elwynn Forest
-	- SubZoneName:
-		- Eastvale Logging Camp
+	- SubZoneName: Eastvale Logging Camp
 - **Explorers' League Outpost, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Explorers' League Outpost
+	- SubZoneName: Explorers' League Outpost
 - **Feathermoon Stronghold, Feralas**
 	- ZoneName: Feralas
-	- SubZoneName:
-		- Feathermoon Stronghold
+	- SubZoneName: Feathermoon Stronghold
 - **Fizzcrank Airstrip, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Fizzcrank Airstrip
+	- SubZoneName: Fizzcrank Airstrip
 - **Fordragon Hold, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Fordragon Hold
+	- SubZoneName: Fordragon Hold
 - **Forest Song, Ashenvale**
 	- ZoneName: Ashenvale
-	- SubZoneName:
-		- Forest Song
+	- SubZoneName: Forest Song
 - **Fort Wildervar, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Fort Wildervar (or) Fort Wildevar
+	- SubZoneName: Fort Wildervar (or) Fort Wildevar
 - **Frosthold, The Storm Peaks**
 	- ZoneName: The Storm Peaks
-	- SubZoneName:
-		- Frosthold
+	- SubZoneName: Frosthold
 - **Goldshire, Elwynn Forest**
 	- ZoneName: Elwynn Forest
-	- SubZoneName:
-		- Goldshire
+	- SubZoneName: Goldshire
 - **Hillsbrad Fields, Hillsbrad Foothills**
 	- ZoneName: Hillsbrad Foothills
-	- SubZoneName:
-		- Hillsbrad Fields
+	- SubZoneName: Hillsbrad Fields
 - **Honor Hold, Hellfire Peninsula**
 	- ZoneName: Hellfire Peninsula
-	- SubZoneName:
-		- Honor Hold
+	- SubZoneName: Honor Hold
 - **Kharanos, Dun Morogh**
 	- ZoneName: Dun Morogh
-	- SubZoneName:
-		- Kharanos
+	- SubZoneName: Kharanos
 - **Lakeshire, Redridge Mountains**
 	- ZoneName: Redridge Mountains
-	- SubZoneName:
-		- Lakeshire
+	- SubZoneName: Lakeshire
 - **The Maclure Vineyards, Elwynn Forest**
 	- ZoneName: Elwynn Forest
-	- SubZoneName:
-		- The Maclure Vineyards
+	- SubZoneName: The Maclure Vineyards
 - **Menethil Harbor, Wetlands**
 	- ZoneName: Wetlands
-	- SubZoneName:
-		- Menethil Harbor
+	- SubZoneName: Menethil Harbor
 - **Morgan's Vigil, Burning Steppes**
 	- ZoneName: Burning Steppes
-	- SubZoneName:
-		- Morgan's Vigil
+	- SubZoneName: Morgan's Vigil
 - **Nethergarde Keep, Blasted Lands**
 	- ZoneName: Blasted Lands
-	- SubZoneName:
-		- Nethergarde Keep
+	- SubZoneName: Nethergarde Keep
 - **Nijel's Point, Desolace**
 	- ZoneName: Desolace
-	- SubZoneName:
-		- Nijel's Point
+	- SubZoneName: Nijel's Point
 - **Orebor Harborage, Zangarmarsh**
 	- ZoneName: Zangarmarsh
-	- SubZoneName:
-		- Orebor Harborage
+	- SubZoneName: Orebor Harborage
 - **Pyrewood Village, Silverpine Forest**
 	- ZoneName: Silverpine Forest
-	- SubZoneName:
-		- Pyrewood Village
+	- SubZoneName: Pyrewood Village
 - **Rebel Camp, Stranglethorn Vale**
 	- ZoneName: Stranglethorn Vale
-	- SubZoneName:
-		- Rebel Camp
+	- SubZoneName: Rebel Camp
 - **Refuge Pointe, Arathi Highlands**
 	- ZoneName: Arathi Highlands
-	- SubZoneName:
-		- Refuge Pointe
+	- SubZoneName: Refuge Pointe
 - **Rut'theran Village, Teldrassil**
 	- ZoneName: Teldrassil
-	- SubZoneName:
-		- Rut'theran Village (or) Rut'Theran Village
+	- SubZoneName: Rut'theran Village (or) Rut'Theran Village
 - **Sentinel Hill, Westfall**
 	- ZoneName: Westfall
-	- SubZoneName:
-		- Sentinel Hill
+	- SubZoneName: Sentinel Hill
 - **Southshore, Hillsbrad Foothills**
 	- ZoneName: Hillsbrad Foothills
-	- SubZoneName:
-		- Southshore
+	- SubZoneName: Southshore
 - **Starfall Village, Winterspring**
 	- ZoneName: Winterspring
-	- SubZoneName:
-		- Starfall Village
+	- SubZoneName: Starfall Village
 - **Stars' Rest, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Stars' Rest (or) Star's Rest
+	- SubZoneName: Stars' Rest (or) Star's Rest
 - **Stonetalon Peak, Stonetalon Mountains**
 	- ZoneName: Stonetalon Mountains
-	- SubZoneName:
-		- Stonetalon Peak
+	- SubZoneName: Stonetalon Peak
 - **Sylvanaar, Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
-	- SubZoneName:
-		- Sylvanaar
+	- SubZoneName: Sylvanaar
 - **Talonbranch Glade, Felwood**
 	- ZoneName: Felwood
-	- SubZoneName:
-		- Talonbranch Glade
+	- SubZoneName: Talonbranch Glade
 - **Talrendis Point, Azshara**
 	- ZoneName: Azshara
-	- SubZoneName:
-		- Talrendis Point
+	- SubZoneName: Talrendis Point
 - **Telaar, Nagrand**
 	- ZoneName: Nagrand
-	- SubZoneName:
-		- Telaar
+	- SubZoneName: Telaar
 - **Telredor, Zangarmarsh**
 	- ZoneName: Zangarmarsh
-	- SubZoneName:
-		- Telredor
+	- SubZoneName: Telredor
 - **Temple of Telhamat, Hellfire Peninsula**
 	- ZoneName: Hellfire Peninsula
-	- SubZoneName:
-		- Temple of Telhamat
+	- SubZoneName: Temple of Telhamat
 - **Thalanaar, Feralas**
 	- ZoneName: Feralas
-	- SubZoneName:
-		- Thalanaar
+	- SubZoneName: Thalanaar
 - **Thelsamar, Loch Modan**
 	- ZoneName: Loch Modan
-	- SubZoneName:
-		- Thelsamar
+	- SubZoneName: Thelsamar
 - **Theramore Isle, Dustwallow Marsh**
 	- ZoneName: Dustwallow Marsh
-	- SubZoneName:
-		- Theramore Isle
+	- SubZoneName: Theramore Isle
 - **Toshley's Station, Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
-	- SubZoneName:
-		- Toshley's Station
+	- SubZoneName: Toshley's Station
 - **Valiance Keep, Borean Tundra**
 	- ZoneName: Borean Tundra
 	- SubZoneName:
@@ -566,143 +441,109 @@
 		- The Stormbreaker
 - **Valgarde, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Valgarde
+	- SubZoneName: Valgarde
 - **Westfall Brigade Encampment, Grizzly Hills**
 	- ZoneName: Grizzly Hills
-	- SubZoneName:
-		- Westfall Brigade Encampment
+	- SubZoneName: Westfall Brigade Encampment
 - **Westguard Keep, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Westguard Keep
+	- SubZoneName: Westguard Keep
 - **Wildhammer Stronghold, Shadowmoon Valley**
 	- ZoneName: Shadowmoon Valley
-	- SubZoneName:
-		- Wildhammer Stronghold
+	- SubZoneName: Wildhammer Stronghold
 - **Windrunner's Overlook, Crystalsong Forest**
 	- ZoneName: Crystalsong Forest
-	- SubZoneName:
-		- Windrunner's Overlook
+	- SubZoneName: Windrunner's Overlook
 - **Wintergarde Keep, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Wintergarde Keep
+	- SubZoneName: Wintergarde Keep
 
 ### Neutral:
 
 - **Aeris Landing, Nagrand**
 	- ZoneName: Nagrand
-	- SubZoneName:
-		- Aeris Landing		
+	- SubZoneName: Aeris Landing		
 - **Altar of Sha'tar, Shadowmoon Valley**
 	- ZoneName: Shadowmoon Valley
-	- SubZoneName:
-		- Altar of Sha'tar
+	- SubZoneName: Altar of Sha'tar
 - **Amber Ledge, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Amber Ledge
+	- SubZoneName: Amber Ledge
 - **The Argent Stand, Zul'drak**
 	- ZoneName: Zul'drak
-	- SubZoneName:
-		- The Argent Stand
+	- SubZoneName: The Argent Stand
 - **Argent Tournament Grounds, Icecrown**
 	- ZoneName: Icecrown
-	- SubZoneName:
-		- Argent Tournament Grounds
+	- SubZoneName: Argent Tournament Grounds
 - **Argent Vanguard, Icecrown**
 	- ZoneName: Icecrown
-	- SubZoneName:
-		- Argent Vanguard
+	- SubZoneName: Argent Vanguard
 - **Blackwatch, Icecrown**
 	- ZoneName: Icecrown
-	- SubZoneName:
-		- Blackwatch
+	- SubZoneName: Blackwatch
 - **Bouldercrag's Refuge, The Storm Peaks**
 	- ZoneName: The Storm Peaks
-	- SubZoneName:
-		- Bouldercrag's Refuge
+	- SubZoneName: Bouldercrag's Refuge
 - **Cenarion Hold, Silithus**
 	- ZoneName: Silithus
-	- SubZoneName:
-		- Cenarion Hold
+	- SubZoneName: Cenarion Hold
 - **Cenarion Refuge, Zangarmarsh**
 	- ZoneName: Zangarmarsh
-	- SubZoneName:
-		- Cenarion Refuge
+	- SubZoneName: Cenarion Refuge
 - **Cosmowrench, Netherstorm**
 	- ZoneName: Netherstorm
-	- SubZoneName:
-		- Cosmowrench
+	- SubZoneName: Cosmowrench
 - **Crusaders' Pinnacle, Icecrown**
 	- ZoneName: Icecrown
-	- SubZoneName:
-		- Crusaders' Pinnacle
+	- SubZoneName: Crusaders' Pinnacle
 - **Darrowshire, Eastern Plaguelands**
 	- ZoneName: Eastern Plaguelands
-	- SubZoneName:
-		- Darrowshire
+	- SubZoneName: Darrowshire
 - **Dawn's Reach, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Dawn's Reach
+	- SubZoneName: Dawn's Reach
 - **Death's Rise, Icecrown**
 	- ZoneName: Icecrown
-	- SubZoneName:
-		- Death's Rise
+	- SubZoneName: Death's Rise
 - **Dorian's Outpost, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Dorian's Outpost
+	- SubZoneName: Dorian's Outpost
 - **Dubra'Jin, Zul'Drak**
 	- ZoneName: Zul'Drak
-	- SubZoneName:
-		- Dubra'Jin
+	- SubZoneName: Dubra'Jin
 - **Dun Niffelem, The Storm Peaks**
 	- ZoneName: The Storm Peaks
-	- SubZoneName:
-		- Dun Niffelem
+	- SubZoneName: Dun Niffelem
 - **Ebon Watch, Zul'drak**
 	- ZoneName: Zul'drak
-	- SubZoneName:
-		- Ebon Watch
+	- SubZoneName: Ebon Watch
 - **Emerald Sanctuary, Felwood**
 	- ZoneName: Felwood
-	- SubZoneName:
-		- Emerald Sanctuary
+	- SubZoneName: Emerald Sanctuary
 - **Evergrove, Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
-	- SubZoneName:
-		- Evergrove
-- **Frenzyheart Hill, Sholazar Basin** (at odds with the Oracles in Rainspeaker Canopy)
+	- SubZoneName: Evergrove
+- **Frenzyheart Hill, Sholazar Basin** _(at odds with the Oracles in Rainspeaker Canopy)_
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Frenzyheart Hill
+	- SubZoneName: Frenzyheart Hill
 - **Granite Springs, Grizzly Hills**
 	- ZoneName: Grizzly Hills
-	- SubZoneName:
-		- Granite Springs
+	- SubZoneName: Granite Springs
 - **Halaa, Nagrand**
 	- ZoneName: Nagrand
-	- SubZoneName:
-		- Halaa
+	- SubZoneName: Halaa
 - **The Harborage, Swamp of Sorrows**
 	- ZoneName: Swamp of Sorrows
-	- SubZoneName:
-		- The Harborage
+	- SubZoneName: The Harborage
 - **K3, The Storm Peaks**
 	- ZoneName: The Storm Peaks
-	- SubZoneName:
-		- K3
+	- SubZoneName: K3
 - **Kamagua, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Kamagua
+	- SubZoneName: Kamagua
 - **Kartak's Hold, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Kartak's Hold
+	- SubZoneName: Kartak's Hold
 - **Kirin'Var Village, Netherstorm**
 	- ZoneName: Netherstorm
 	- SubZoneName:
@@ -712,28 +553,22 @@
 		- The Violet Tower
 - **Lakeside Landing, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Lakeside Landing
+	- SubZoneName: Lakeside Landing
 - **Light's Breach, Zul'drak**
 	- ZoneName: Zul'drak
-	- SubZoneName:
-		- Light's Breach
+	- SubZoneName: Light's Breach
 - **Light's Hope Chapel, Eastern Plaguelands**
 	- ZoneName: Eastern Plaguelands
-	- SubZoneName:
-		- Light's Hope Chapel
+	- SubZoneName: Light's Hope Chapel
 - **Light's Trust, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Light's Trust
+	- SubZoneName: Light's Trust
 - **Marshal's Refuge, Un'Goro Crater**
 	- ZoneName: Un'Goro Crater
-	- SubZoneName:
-		- Marshal's Refuge
+	- SubZoneName: Marshal's Refuge
 - **Midrealm Post, Netherstorm**
 	- ZoneName: Netherstorm
-	- SubZoneName:
-		- Midrealm Post
+	- SubZoneName: Midrealm Post
 - **Mirage Raceway, Thousand Needles**
 	- ZoneName: Thousand Needles
 	- SubZoneName:
@@ -741,72 +576,55 @@
 		- The Shimmering Flats
 - **Mistwhisper Refuge, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Mistwhisper Refuge
+	- SubZoneName: Mistwhisper Refuge
 - **Moa'ki Harbor, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Moa'ki Harbor
+	- SubZoneName: Moa'ki Harbor
 - **Mudsprocket, Dustwallow Marsh**
 	- ZoneName: Dustwallow Marsh
-	- SubZoneName:
-		- Mudsprocket
+	- SubZoneName: Mudsprocket
 - **Nesingwary Base Camp, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Nesingwary Base Camp
+	- SubZoneName: Nesingwary Base Camp
 - **Nesingwary's Expedition, Stranglethorn Vale**
 	- ZoneName: Stranglethorn Vale
-	- SubZoneName:
-		- Nesingwary's Expedition
+	- SubZoneName: Nesingwary's Expedition
 - **Nighthaven, Moonglade**
 	- ZoneName: Moonglade
-	- SubZoneName:
-		- Nighthaven
+	- SubZoneName: Nighthaven
 - **Ogri'la, Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
-	- SubZoneName:
-		- Ogri'la
+	- SubZoneName: Ogri'la
 - **Protectorate Watch Post, Netherstorm**
 	- ZoneName: Netherstorm
-	- SubZoneName:
-		- Protectorate Watch Post
-- **Rainspeaker Canopy, Sholazar Basin** (at odds with the Frenzyheart Tribe in Frenzyheart Hill)
+	- SubZoneName: Protectorate Watch Post
+- **Rainspeaker Canopy, Sholazar Basin** _(at odds with the Frenzyheart Tribe in Frenzyheart Hill)_
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Rainspeaker Canopy
+	- SubZoneName: Rainspeaker Canopy
 - **River's Heart, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- River's Heart
+	- SubZoneName: River's Heart
 - **Sanctum of the Stars, Shadowmoon Valley**
 	- ZoneName: Shadowmoon Valley
-	- SubZoneName:
-		- Sanctum of the Stars
+	- SubZoneName: Sanctum of the Stars
 - **Scalawag Point, Howling Fjord**
 	- ZoneName: Howling Fjord
-	- SubZoneName:
-		- Scalawag Point
+	- SubZoneName: Scalawag Point
 - **The Shadow Vault, Icecrown**
 	- ZoneName: Icecrown
-	- SubZoneName:
-		- The Shadow Vault
+	- SubZoneName: The Shadow Vault
 - **Sparktouched Haven, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Sparktouched Haven
+	- SubZoneName: Sparktouched Haven
 - **Spearborn Encampment, Sholazar Basin**
 	- ZoneName: Sholazar Basin
-	- SubZoneName:
-		- Spearborn Encampment
+	- SubZoneName: Spearborn Encampment
 - **Sporeggar, Zangarmarsh**
 	- ZoneName: Zangarmarsh
-	- SubZoneName:
-		- Sporeggar
+	- SubZoneName: Sporeggar
 - **Steamwheedle Port, Tanaris**
 	- ZoneName: Tanaris
-	- SubZoneName:
-		- Steamwheedle Port
+	- SubZoneName: Steamwheedle Port
 - **The Stormspire, Netherstorm**
 	- ZoneName: Netherstorm
 	- SubZoneName:
@@ -825,36 +643,28 @@
 		- Felwood
 		- Moonglade
 		- Winterspring
-	- SubZoneName:
-		- Timbermaw Hold
+	- SubZoneName: Timbermaw Hold
 - **Thorium Point, Searing Gorge**
 	- ZoneName: Searing Gorge
-	- SubZoneName:
-		- Thorium Point
+	- SubZoneName: Thorium Point
 - **Transitus Shield, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Transitus Shield
+	- SubZoneName: Transitus Shield
 - **Unu'pe, Borean Tundra**
 	- ZoneName: Borean Tundra
-	- SubZoneName:
-		- Unu'pe
+	- SubZoneName: Unu'pe
 - **Valor's Rest, Silithus**
 	- ZoneName: Silithus
-	- SubZoneName:
-		- Valor's Rest
+	- SubZoneName: Valor's Rest
 - **Venture Bay, Grizzly Hills**
 	- ZoneName: Grizzly Hills
-	- SubZoneName:
-		- Venture Bay
+	- SubZoneName: Venture Bay
 - **Wyrmrest Temple, Dragonblight**
 	- ZoneName: Dragonblight
-	- SubZoneName:
-		- Wyrmrest Temple
+	- SubZoneName: Wyrmrest Temple
 - **Zim'Torga, Zul'drak**
 	- ZoneName: Zul'drak
-	- SubZoneName:
-		- Zim'Torga
+	- SubZoneName: Zim'Torga
 
 
 ## Miscelaneous Zones:
@@ -865,12 +675,10 @@
 	- ZoneName: Scarlet Monastery
 - **Razorfen Kraul, The Barrens**, the area directly before Razorfen Kraul instance.
 	- ZoneName: Razorfen Kraul
-	- SubZoneName:
-		- Razorfen Kraul
+	- SubZoneName: Razorfen Kraul
 - **Razorfen Downs, The Barrens**, the area directly before Razorfen Kraul instance.
 	- ZoneName: Razorfen Downs
-	- SubZoneName:
-		- Razorfen Downs
+	- SubZoneName: Razorfen Downs
 - **Wailing Caverns, The Barrens**, the Cave before Wailing Caverns instance.
 	- ZoneName: Wailing Caverns
 - **The Deadmines, Westfall**, the Cave before The Deadmines instance.
@@ -879,9 +687,7 @@
 	- ZoneName: Gnomeregan
 - **Caverns of Time, Tanaris**
 	- ZoneName: Tanaris
-	- SubZoneName:
-		- Caverns of Time
-
+	- SubZoneName: Caverns of Time
 
 ## Zones:
 ### Eastern Kingdoms:
@@ -1027,7 +833,6 @@
 - **Zul'Drak**
 	- ZoneName: Zul'Drak
 
-
 # Instances:
 
 ## Vanilla WoW:
@@ -1090,7 +895,6 @@
 - The Forge of Souls
 - Pit of Saron
 - Halls of Reflection
-
 
 ## Battleground:
 
