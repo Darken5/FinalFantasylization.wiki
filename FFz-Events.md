@@ -1,0 +1,50 @@
+# Events in FFz:
+
+- Battle fanfare
+- Player is Ghost
+- Player is Dead
+- Player is On Taxi (Horde or Alliance)
+- Player in Combat
+	- Boss (World, Dungeon, Battleground)
+	- PVE (World, Dungeon, Battleground)
+	- PVP (World, Battleground)
+- Player in Combat while Mounted
+- Player is Mounted in Hostile Zone
+- Player on Flying Mount (Horde and Alliance)
+- Player is Mounted
+- Player is Swimming (Normal and DarkSwimming)
+- Starting Areas
+- Capitals (Horde, Alliance, Neutral)
+- Towns (Horde, Alliance, Neutral)
+- Some Misc Areas
+- Player in Dungeon
+- Player in Raid
+- Player in Battleground
+- Player is Resting (Horde or Alliance)
+- /Dance EMOTE
+	- Blood Elf Female 
+	- Blood Elf Male 
+	- Draenei Female 
+	- Draenei Male 
+	- Dwarf Female 
+	- Dwarf Male 
+	- Gnome Female 
+	- Gnome Male 
+	- Human Female 
+	- Human Male 
+	- Night Elf Female 
+	- Night Elf Male 
+	- Orc Female 
+	- Orc Male 
+	- Tauren Female 
+	- Tauren Male 
+	- Troll Female 
+	- Troll Male 
+	- Undead Female 
+	- Undead Male 
+	- Druid Bear Form 
+	- Druid Cat Form 
+	- Druid Moonkin Form 
+	- Druid Tree of Life Form 
+	- Shaman Ghost Wolf Form 
+- Chocobo Kweh! on Jump while riding a "strider" mount
