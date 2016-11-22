@@ -1,6 +1,6 @@
 ## Starting Areas:
 
-### Horde: (Horde or Hostile)
+### Horde: (Horde or Hostile) (4)
 
 1. **Sunstrider Isle, Eversong Woods** ( Blood Elf Starting Area )
 	- ZoneName: Eversong Woods
@@ -27,7 +27,7 @@
 		- Camp Narache
 		- Red Cloud Mesa
 			
-### Alliance: (Alliance or Hostile)
+### Alliance: (Alliance or Hostile) (4)
 
 1. **Coldridge Valley, Dun Morogh** ( Dwarf and Gnome Starting Area )
 	- ZoneName: Dun Morogh
@@ -56,7 +56,7 @@
 		- Shadowglen
 		- Aldrassil
 
-### Neutral:
+### Neutral: (2)
 
 1. **Acherus: The Ebon Hold** ( Death Knight Starting Town )
 	- ZoneName: Plaguelands: The Scarlet Enclave
@@ -70,7 +70,7 @@
 
 ## Capitals:
 
-### Horde: (Horde or Hostile)
+### Horde: (Horde or Hostile) (4)
 
 1. **Orgrimmar**
 	- ZoneName: Orgrimmar
@@ -83,7 +83,7 @@
 	- ZoneName: Undercity
 	- SubZoneName: Ruins of Lordaeron
 			 
-### Alliance: (Alliance or Hostile)
+### Alliance: (Alliance or Hostile) (4)
 
 1. **Darnassus**
 	- ZoneName: Darnassus
@@ -96,7 +96,7 @@
 1. **The Exodar**
 	- ZoneName: The Exodar
 			
-### Neutral:
+### Neutral: (8)
 
 1. **Area 52, Netherstorm**
 	- ZoneName: Netherstorm
@@ -124,7 +124,7 @@
 	- SubZoneName: Lower City
 			
 ## Towns (w/subzones):
-### Horde: (Horde or Hostile)
+### Horde: (Horde or Hostile) (51)
 
 1. **Agmar's Hammer, Dragonblight**
 	- ZoneName: Dragonblight
@@ -282,7 +282,7 @@
 	- ZoneName: Ashenvale
 	- SubZoneName: Zoram'gar Outpost
 
-### Alliance: (Alliance or Hostile)
+### Alliance: (Alliance or Hostile) (57)
 
 1. **Aerie Peak, The Hinterlands**
 	- ZoneName: The Hinterlands
@@ -458,7 +458,7 @@
 	- ZoneName: Dragonblight
 	- SubZoneName: Wintergarde Keep
 
-### Neutral:
+### Neutral: (63)
 
 1. **Aeris Landing, Nagrand**
 	- ZoneName: Nagrand
@@ -667,7 +667,7 @@
 	- SubZoneName: Zim'Torga
 
 
-## Miscelaneous Zones:
+## Miscelaneous Zones: (8)
 
 1. **Deeprun Tram**, Between Stormwing City and Ironforge
 	- ZoneName: Deeprun Tram
@@ -690,7 +690,7 @@
 	- SubZoneName: Caverns of Time
 
 ## Zones:
-### Eastern Kingdoms:
+### Eastern Kingdoms: (26)
 
 1. **Alterac Mountains**
 	- ZoneName: Alterac Mountains
@@ -745,7 +745,7 @@
 1. **Wetlands**
 	- ZoneName: Wetlands
 	
-### Kalimdor:
+### Kalimdor: (20)
 
 1. **Ashenvale**
 	- ZoneName: Ashenvale
@@ -788,7 +788,7 @@
 1. **Winterspring**
 	- ZoneName: Winterspring
 
-### Outland:
+### Outland: (7)
 
 1. **Blade's Edge Mountains**
 	- ZoneName: Blade's Edge Mountains
@@ -805,7 +805,7 @@
 1. **Zangarmarsh**
 	- ZoneName: Zangarmarsh
 
-### Northrend:
+### Northrend: (11)
 
 1. **Borean Tundra**
 	- ZoneName: Borean Tundra
@@ -835,7 +835,7 @@
 
 # Instances:
 
-## Vanilla WoW:
+## Vanilla WoW: (20)
 
 1. Ragefire Chasm
 1. Wailing Caverns
@@ -858,7 +858,7 @@
 1. Stratholme
 1. Scholomance
 
-## Burning Crusade:
+## Burning Crusade: (16)
 
 1. Hellfire Ramparts
 1. The Blood Furnace
@@ -877,7 +877,7 @@
 1. The Black Morass
 1. Magisters' Terrace
 
-## Wrath of the Lich King:
+## Wrath of the Lich King: (16)
 
 1. Utgarde Keep
 1. The Nexus
@@ -896,7 +896,7 @@
 1. Pit of Saron
 1. Halls of Reflection
 
-## Battleground:
+## Battleground: (6)
 
 1. Alterac Valley
 1. Arathi Basin
