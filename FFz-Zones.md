@@ -87,7 +87,6 @@
 
 1. **Darnassus**
 	- ZoneName: Darnassus
-	- SubZoneName:
 1. **Ironforge**
 	- ZoneName: Ironforge
 	- SubZoneName: Gates of Ironforge
@@ -106,7 +105,6 @@
 	- SubZoneName: Booty Bay
 1. **Dalaran**
 	- ZoneName: Dalaran
-	- SubZoneName:
 1. **Acherus: The Ebon Hold, Eastern Plaguelands**
 	- ZoneName: Eastern Plaguelands
 	- SubZoneName: Acherus: The Ebon Hold
