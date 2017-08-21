@@ -318,6 +318,7 @@
 1. **Darkshire, Duskwood**
 	- ZoneName: Duskwood
 	- SubZoneName: Darkshire
+	- MiniMapZoneName: Darkshire Town Hall
 1. **Dolanaar, Teldrassil**
 	- ZoneName: Teldrassil
 	- SubZoneName: Dolanaar
@@ -357,9 +358,11 @@
 1. **Kharanos, Dun Morogh**
 	- ZoneName: Dun Morogh
 	- SubZoneName: Kharanos
+	- MiniMapZoneName: Steelgrill's Depot
 1. **Lakeshire, Redridge Mountains**
 	- ZoneName: Redridge Mountains
 	- SubZoneName: Lakeshire
+	- MinimapZoneName: Lakeshire Town Hall
 1. **The Maclure Vineyards, Elwynn Forest**
 	- ZoneName: Elwynn Forest
 	- SubZoneName: The Maclure Vineyards
