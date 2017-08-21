@@ -396,6 +396,7 @@
 1. **Sentinel Hill, Westfall**
 	- ZoneName: Westfall
 	- SubZoneName: Sentinel Hill
+	- MiniMapZoneName: Sentinel Tower
 1. **Southshore, Hillsbrad Foothills**
 	- ZoneName: Hillsbrad Foothills
 	- SubZoneName: Southshore
